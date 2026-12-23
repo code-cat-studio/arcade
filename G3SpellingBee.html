@@ -399,16 +399,16 @@
 
   <div class="setup-card">
     <div class="setup-label">Player 1</div>
-    <input class="name-input" id="name1" type="text" placeholder="Name" maxlength="16" autocomplete="off" />
+    <input class="name-input" id="name1" type="text" placeholder="First name..." maxlength="16" autocomplete="off" />
   </div>
   <div class="setup-card name-card optional">
     <div class="setup-label">Player 2 <span style="font-size:11px;color:#aaa;font-weight:600;margin-left:6px;">optional</span></div>
-    <input class="name-input" id="name2" type="text" placeholder="Name (optional)" maxlength="16" autocomplete="off" />
+    <input class="name-input" id="name2" type="text" placeholder="First name (optional)..." maxlength="16" autocomplete="off" />
     <div class="setup-hint">Leave blank to play solo</div>
   </div>
   <div class="setup-card name-card optional">
     <div class="setup-label">Player 3 <span style="font-size:11px;color:#aaa;font-weight:600;margin-left:6px;">optional</span></div>
-    <input class="name-input" id="name3" type="text" placeholder="Name (optional)" maxlength="16" autocomplete="off" />
+    <input class="name-input" id="name3" type="text" placeholder="First name (optional)..." maxlength="16" autocomplete="off" />
   </div>
 
 
@@ -604,6 +604,134 @@ const MODULES = [
     { word: 'raw',      sentence: "Carrots can be eaten raw or cooked." },
     { word: 'salt',     sentence: "She added a pinch of salt to the soup." },
     { word: 'sauce',    sentence: "I love pasta with tomato sauce." }
+  ]},
+  { name: 'Module 5', words: [
+    { word: 'avoid', sentence: "Try to avoid stepping in the puddles." },
+    { word: 'choice', sentence: "She made a good choice for her book report." },
+    { word: 'joint', sentence: "They worked on a joint project together." },
+    { word: 'joy', sentence: "The puppy jumped with joy." },
+    { word: 'moisture', sentence: "The towel still had some moisture in it." },
+    { word: 'noise', sentence: "I heard a strange noise outside." },
+    { word: 'oil', sentence: "Dad used oil to fix the squeaky door." },
+    { word: 'point', sentence: "She made a good point during the discussion." },
+    { word: 'spoil', sentence: "Don't let the milk spoil in the sun." },
+    { word: 'voice', sentence: "She has a lovely singing voice." },
+    { word: 'hear', sentence: "Can you hear the birds singing?" },
+    { word: 'here', sentence: "Please put your bag here by the door." },
+    { word: 'hole', sentence: "The dog dug a hole in the yard." },
+    { word: 'hour', sentence: "We waited for an hour at the doctor's office." },
+    { word: 'our', sentence: "This is our classroom." },
+    { word: 'peace', sentence: "The two countries signed a peace agreement." },
+    { word: 'piece', sentence: "Can I have a piece of cake?" },
+    { word: 'their', sentence: "The students brought their lunch boxes." },
+    { word: 'there', sentence: "Put the books over there." },
+    { word: 'whole', sentence: "She ate the whole sandwich." },
+    { word: 'contraction', sentence: "Don't is a contraction for do not." },
+    { word: 'couldn\'t', sentence: "He couldn't find his shoes this morning." },
+    { word: 'doesn\'t', sentence: "She doesn't like spicy food." },
+    { word: 'haven\'t', sentence: "We haven't finished our homework yet." },
+    { word: 'he\'d', sentence: "He'd like to come to the party." },
+    { word: 'I\'d', sentence: "I'd love to visit the zoo again." },
+    { word: 'we\'d', sentence: "We'd better hurry or we'll be late." },
+    { word: 'weren\'t', sentence: "They weren't ready when the bus arrived." },
+    { word: 'won\'t', sentence: "She won't forget her umbrella today." },
+    { word: 'would\'ve', sentence: "I would've called if I had your number." }
+  ]},
+  { name: 'Module 6', words: [
+    { word: 'acorn', sentence: "The squirrel buried an acorn in the yard." },
+    { word: 'artist', sentence: "The artist painted a beautiful mountain scene." },
+    { word: 'barking', sentence: "The neighbor's dog kept barking all night." },
+    { word: 'carve', sentence: "Grandpa will carve the turkey for dinner." },
+    { word: 'chore', sentence: "Feeding the cat is my morning chore." },
+    { word: 'horse', sentence: "She rode a horse at the farm." },
+    { word: 'large', sentence: "The elephant is a very large animal." },
+    { word: 'market', sentence: "We bought fresh vegetables at the market." },
+    { word: 'north', sentence: "The wind was blowing from the north." },
+    { word: 'storm', sentence: "A big storm knocked out the power." },
+    { word: 'chirp', sentence: "I heard a bird chirp outside my window." },
+    { word: 'churning', sentence: "The waves were churning during the storm." },
+    { word: 'curly', sentence: "She has curly brown hair." },
+    { word: 'firm', sentence: "He gave a firm handshake." },
+    { word: 'nurse', sentence: "The nurse checked my temperature." },
+    { word: 'serve', sentence: "It's my turn to serve the ball." },
+    { word: 'shirt', sentence: "He wore a clean white shirt." },
+    { word: 'swerve', sentence: "The driver had to swerve to miss the dog." },
+    { word: 'work', sentence: "My parents go to work every day." },
+    { word: 'worry', sentence: "Don't worry, everything will be fine." },
+    { word: 'air', sentence: "I took a deep breath of fresh air." },
+    { word: 'bare', sentence: "He walked on the beach with bare feet." },
+    { word: 'bear', sentence: "We saw a black bear at the zoo." },
+    { word: 'careless', sentence: "It was careless to leave the door unlocked." },
+    { word: 'fear', sentence: "She has a fear of spiders." },
+    { word: 'hair', sentence: "She brushed her long hair." },
+    { word: 'pear', sentence: "I packed an apple and a pear for lunch." },
+    { word: 'share', sentence: "Please share your crayons with your friend." },
+    { word: 'shearing', sentence: "The farmer was shearing the sheep's wool." },
+    { word: 'wear', sentence: "What will you wear to the party?" }
+  ]},
+  { name: 'Module 7', words: [
+    { word: 'afternoon', sentence: "We have recess in the afternoon." },
+    { word: 'anyone', sentence: "Did anyone see my pencil case?" },
+    { word: 'daylight', sentence: "We walked home while it was still daylight." },
+    { word: 'faraway', sentence: "They dreamed of visiting a faraway country." },
+    { word: 'grandmother', sentence: "My grandmother bakes cookies every weekend." },
+    { word: 'Mr.', sentence: "Mr. Lee is my homeroom teacher." },
+    { word: 'Ms.', sentence: "Ms. Chen teaches us art class." },
+    { word: 'nighttime', sentence: "Owls are awake during the nighttime." },
+    { word: 'St.', sentence: "Our school is on Zhongshan St." },
+    { word: 'underground', sentence: "The subway travels underground." },
+    { word: 'calves', sentence: "The farm had three baby calves." },
+    { word: 'echoes', sentence: "Her voice echoes in the empty hallway." },
+    { word: 'geese', sentence: "A flock of geese flew over the lake." },
+    { word: 'goose', sentence: "A goose chased us at the park." },
+    { word: 'lice', sentence: "The school nurse checked our hair for lice." },
+    { word: 'loaf', sentence: "Mom baked a loaf of banana bread." },
+    { word: 'loaves', sentence: "The bakery sold out of bread loaves." },
+    { word: 'louse', sentence: "A louse is a tiny insect that can live in hair." },
+    { word: 'woman', sentence: "The woman helped carry our bags." },
+    { word: 'women', sentence: "The women organized a charity bake sale." },
+    { word: 'crooked', sentence: "The old fence looked crooked and worn." },
+    { word: 'drew', sentence: "She drew a picture of her family." },
+    { word: 'feud', sentence: "The two families had an old feud." },
+    { word: 'foolproof', sentence: "He thought his plan was foolproof." },
+    { word: 'hooves', sentence: "The horse's hooves clattered on the road." },
+    { word: 'mood', sentence: "She was in a happy mood today." },
+    { word: 'pooch', sentence: "Our pooch loves to fetch the ball." },
+    { word: 'scrapbook', sentence: "She made a scrapbook of family photos." },
+    { word: 'smooth', sentence: "The lake was calm and smooth." },
+    { word: 'wooden', sentence: "He built a wooden birdhouse." }
+  ]},
+  { name: 'Module 8', words: [
+    { word: 'admired', sentence: "Everyone admired the sunset over the mountains." },
+    { word: 'changing', sentence: "The weather kept changing all day." },
+    { word: 'dropping', sentence: "He kept dropping his pencil during the test." },
+    { word: 'gripped', sentence: "She gripped the handlebars tightly." },
+    { word: 'invented', sentence: "Who invented the light bulb?" },
+    { word: 'planned', sentence: "We planned a surprise party for her birthday." },
+    { word: 'saving', sentence: "He is saving his allowance for a new bike." },
+    { word: 'skidding', sentence: "The car went skidding on the icy road." },
+    { word: 'swimming', sentence: "We go swimming at the pool every summer." },
+    { word: 'taping', sentence: "She is taping the poster to the wall." },
+    { word: 'darkness', sentence: "The power went out, leaving the room in darkness." },
+    { word: 'effortless', sentence: "She made the dance look effortless." },
+    { word: 'kindness', sentence: "He showed kindness by helping his classmate." },
+    { word: 'painless', sentence: "The doctor said the shot would be painless." },
+    { word: 'rejoin', sentence: "She left the game but wanted to rejoin later." },
+    { word: 'spotless', sentence: "After cleaning, the kitchen was spotless." },
+    { word: 'unequal', sentence: "The teams were unequal in size." },
+    { word: 'unfair', sentence: "It felt unfair that he lost by one point." },
+    { word: 'unfold', sentence: "Watch the story unfold in the next chapter." },
+    { word: 'unwrap', sentence: "The kids couldn't wait to unwrap their gifts." },
+    { word: 'carried', sentence: "She carried the heavy backpack up the stairs." },
+    { word: 'cities', sentence: "Taipei and Tokyo are both big cities." },
+    { word: 'cries', sentence: "The baby cries when she is hungry." },
+    { word: 'denied', sentence: "He denied eating the last cookie." },
+    { word: 'happiness', sentence: "Winning the game filled her with happiness." },
+    { word: 'hurried', sentence: "We hurried to catch the bus." },
+    { word: 'loveliest', sentence: "That was the loveliest garden I have ever seen." },
+    { word: 'parties', sentence: "She loves planning birthday parties." },
+    { word: 'ponies', sentence: "The farm has two small ponies." },
+    { word: 'spied', sentence: "He spied a bird's nest in the tree." }
   ]}
 ];
 let players    = [];
@@ -771,7 +899,7 @@ function loadWord() {
   document.getElementById('word-text').textContent     = currentWord.word;
   document.getElementById('word-sentence').textContent = currentWord.sentence;
   document.getElementById('q-counter').textContent   = 'Word ' + wordCount;
-  document.getElementById('speller-chip').textContent = players[speller] + ' — say - spell - say';
+  document.getElementById('speller-chip').textContent = players[speller] + ' — spell it out loud!';
 
   const graderLabel = players.length === 3
     ? `${players[reader]} — did they spell it correctly?`
